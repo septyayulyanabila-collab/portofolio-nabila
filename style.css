@@ -1,0 +1,206 @@
+:root{
+--pink:#ff80ab;
+--soft-pink:#fce4ec;
+--green:#e8f5e9;
+--dark:#6c8a58;
+}
+
+*{
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+color:var(--dark);
+background:linear-gradient(1350deg,var(--green),var(--soft-pink));
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:40px 20px;
+overflow-x:hidden;
+}
+
+
+.hero{
+text-align:center;
+animation:fadeDown 1.2s ease;
+}
+
+
+.photo-wrapper{
+position:relative;
+display:inline-block;
+}
+
+
+.heart-frame{
+width:220px;
+height:220px;
+background:var(--pink);
+padding:8px;
+clip-path:circle(50%);
+animation:pulse 2s infinite;
+}
+
+
+.heart-frame img{
+width:100%;
+height:100%;
+object-fit:cover;
+clip-path:circle(50%);
+}
+
+
+.flower{
+position:absolute;
+font-size:30px;
+animation:float 3s infinite ease-in-out;
+}
+
+
+.f1{
+top:10px;
+left:-40px;
+}
+
+
+.f2{
+bottom:20px;
+right:-40px;
+}
+
+
+h1{
+font-size:42px;
+color:#d81b60;
+}
+
+
+.hero p{
+font-size:18px;
+}
+
+
+.button{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+border-radius:30px;
+background:#ff80ab;
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+
+.button:hover{
+transform:scale(1.1);
+box-shadow:0 10px 25px #ff80ab;
+}
+
+
+.content{
+display:flex;
+gap:25px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:50px;
+}
+
+
+.card{
+width:320px;
+padding:25px;
+border-radius:25px;
+background:rgba(255,255,255,.65);
+backdrop-filter:blur(12px);
+border:2px solid white;
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+animation:fadeUp 1s ease;
+transition:.4s;
+}
+
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+
+.skills span{
+display:inline-block;
+background:#ff80ab;
+color:white;
+padding:8px 15px;
+border-radius:20px;
+margin:5px;
+}
+
+
+footer{
+margin-top:50px;
+font-weight:bold;
+}
+
+
+@keyframes pulse{
+50%{
+transform:scale(1.05);
+}
+}
+
+
+@keyframes float{
+50%{
+transform:translateY(-15px);
+}
+}
+
+
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+@media(max-width:600px){
+h1{
+font-size:30px;
+}
+.card{
+width:90%;
+}
+}
+
+
+/* Efek tulisan berjalan */
+.cursor{
+    animation: blinkCursor .7s infinite;
+    color:#d81b60;
+}
+
+@keyframes blinkCursor{
+    50%{
+        opacity:0;
+    }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Nabila Septy Ayulya</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="photo-wrapper">
+        <div class="heart-frame">
+            <img src="bila.jpeg" alt="Foto Profil">
+        </div>
+        <span class="flower f1">🌸</span>
+        <span class="flower f2">🌿</span>
+    </div>
+
+    <h1><span id="typing"></span><span class="cursor">|</span></h1>
+    <p>Creative Developer | UI Designer | Accountant.</p>
+
+    <a href="#about" class="button">Lihat Portfolio</a>
+</header>
+
+
+<main class="content">
+
+<section class="card" id="about">
+<h2>Tentang Saya 🌸</h2>
+<p>
+
+Halo, saya Nabila Septy Ayulya, bisa di panggil Bila,
+saya seorang mahasiswa Manajemen Informatika yang antusias di dunia teknologi.
+Perjalanan saya dimulai dari rasa penasaran tentang bagaimana baris kode bisa berubah menjadi aplikasi yang solutif bagi banyak orang.
+</p>
+</section>
+
+
+<section class="card">
+<h2>Skill 🌿</h2>
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>UI Design</span>
+<span>JavaScript</span>
+<span>Office</span>
+<span>Database MySql</span>
+</div>
+</section>
+
+
+<section class="card">
+<h2>Project 🚀</h2>
+<p>Website portfolio</p>
+<p>Dashboard Interaktif</p>
+<p>Sistem Akademik</p>
+<p>Cisko Packet Tracer</p>
+
+</section>
+
+
+<section class="card">
+<h2>Kontak 💌</h2>
+<p> <a href="https://www.instagram.com/nblylya/" 
+       target="_blank" 
+       class="btn instagram">
+        📷 @nblylya
+    </a></p>
+<p>
+    <a href="https://wa.me/6289629904084" target="_blank">💬 089629904084</a>
+</p>
+<p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=septyayulyanabila@gmail.com" target="_blank">
+    📧 septyayulyanabila@gmail.com
+</a>></p>
+</section>
+
+</main>
+
+
+<footer>
+🌿 © 2026 Nabila Septy Ayulya | Keep Creating 🌸
+</footer>
+
+
+<script>
+const text = "Hai, Saya Nabila ✨";
+let index = 0;
+
+function typingEffect(){
+    if(index < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typingEffect,120);
+    }
+}
+
+window.onload = typingEffect;
+</script>
+
+</body>
+</html>
